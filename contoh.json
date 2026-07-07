@@ -1,0 +1,34 @@
+{
+    "nama": "John Doe",
+    "umur": 20,
+    "alamat": "Jl. Raya No. 123",
+    "pekerjaan": "Programmer",
+    "hobi": ["membaca", "bersepeda", "bermain game"],
+    "sekolah": {
+        "nama": "Sekolah ABC",
+        "alamat": "Jl. Raya No. 123",
+        "kelas": "10",
+        "jurusan": "IPA"
+    }
+}
+
+data class UserItem {
+    nama: string;
+    umur: number;
+    alamat: string;
+    pekerjaan: string;
+    hobi: string[];
+   sekolah : SekolahItem;
+}
+
+data class SekolahItem {
+    nama: string;
+    alamat: string;
+    kelas: string;
+    jurusan: string;
+}
+
+data class User {
+    username: string;
+    password: string;
+}
